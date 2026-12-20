@@ -111,8 +111,11 @@
 ## ᴄᴏɴᴛʀɪʙᴜᴛɪᴏɴ <img src="https://emojis.slackmojis.com/emojis/images/1692206783/67533/extreme-teamwork.gif?1692206783" width="22">
 
 <p align="center">
-  <img src="https://github-readme-streak-stats-five-vert.vercel.app/?user=Kamali6626&theme=dark&date_format=j%20M%5B%20Y%5D" alt="kamai" />
+  <a href="https://github.com/Kamali6626">
+    <img src="https://streak-stats.demolab.com/?user=Kamali6626&theme=dark&date_format=j%20M%5B%20Y%5D" alt="Kamali's GitHub streak stats" />
+  </a>
 </p>
+
 
 ---
 
