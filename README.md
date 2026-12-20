@@ -120,12 +120,14 @@
 ---
 
 ### ᴄᴏɴᴛʀɪʙᴜᴛɪᴏɴ ɢʀᴀᴘʜ 📊
+<img src="https://emojis.slackmojis.com/emojis/images/1692206783/67533/extreme-teamwork.gif?1692206783" width="22">
 
 <p align="center">
   <a href="https://github.com/Kamali6626">
-    <img src="https://github-readme-streak-stats-five-vert.vercel.app/?user=Kamali6626&theme=dark&date_format=j%20M%5B%20Y%5D" alt="Kamali's GitHub streak stats" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kamali6626&bg_color=000000&color=58A6FF&line=58A6FF&point=58A6FF&area=true&hide_border=true" alt="Kamali's GitHub activity graph" />
   </a>
 </p>
+
 
 
 ---
